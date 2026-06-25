@@ -1,0 +1,62 @@
+ # 操作系统文件
+ .DS_Store
+ Thumbs.db
+ desktop.ini
+ ehthumbs.db
+ *.swp
+ *.swo
+ *~
+ 
+ # IDE / 编辑器
+ .idea/
+ .vscode/
+ *.sublime-workspace
+ *.sublime-project
+ .project
+ .classpath
+ .settings/
+ *.code-workspace
+ 
+ # 依赖 / 包管理
+ node_modules/
+ vendor/
+ .venv/
+ venv/
+ env/
+ __pycache__/
+ *.pyc
+ *.pyo
+ .env
+ .tox/
+ 
+ # 构建产物
+ dist/
+ build/
+ *.exe
+ *.dll
+ *.so
+ *.dylib
+ *.o
+ *.obj
+ *.class
+ target/
+ *.jar
+ 
+ # 日志 / 临时文件
+ *.log
+ tmp/
+ temp/
+ 
+ # 配置
+ .env.local
+ .env.*.local
+ 
+ # 大文件 / 二进制
+ *.zip
+ *.tar
+ *.gz
+ *.rar
+ *.7z
+ 
+ # Git
+ .git/
